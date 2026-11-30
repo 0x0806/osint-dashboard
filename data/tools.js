@@ -209,6 +209,7 @@
       {"id":"backlink-watch","name":"Backlink Watch","cat":"website","desc":"Check who links back to a website.","url":"https://www.backlinkwatch.com/index.php","types":["any"],"ref":true},
       {"id":"wayback-machine","name":"Wayback Machine","cat":"website","desc":"Browse archived snapshots of a site","url":"https://web.archive.org/web/*/{{q}}","types":["domain","url"]},
       {"id":"osint-crypto","name":"Awesome OSINT Blockchain Analysis","cat":"crypto","desc":"A list of useful Crypto resources for OSINT investigations","url":"https://github.com/aaarghhh/awesome_osint_blockchain_analysis","types":["any"],"ref":true,"aliases":["OSINT Crypto"]},
+      {"id":"h1dr4-onchain-registry","name":"H1DR4 Onchain Crime Registry","cat":"crypto","desc":"Public incident reference with an evidence timeline, transaction graph and source links for the Bybit theft","url":"https://h1dr4.dev/onchain/registry","types":["any"],"ref":true},
       {"id":"blockchair","name":"Blockchair","cat":"crypto","desc":"Multi-chain blockchain explorer and search","url":"https://blockchair.com/search?q={{q}}","types":["all"]},
       {"id":"etherscan","name":"Etherscan","cat":"crypto","desc":"Ethereum address, transaction and contract explorer","url":"https://etherscan.io/search?q={{q}}","types":["all"]},
       {"id":"grayhatwarfare","name":"GrayHatWarfare","cat":"code","desc":"Lists open s3 buckets and helps you search for interesting files.","url":"https://buckets.grayhatwarfare.com/","types":["any"],"ref":true,"aliases":["Gray Hat War Fare"]},
